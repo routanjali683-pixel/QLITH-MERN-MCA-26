@@ -1,0 +1,111 @@
+/* /* h1 {
+  border: 1px solid red;
+}
+#heading-id {
+  border: 1px solid blue;
+  background-color: aqua;
+}
+.heading-class {
+  background-color: blue;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+}
+div,
+p,
+span,
+button,
+ul,
+li,
+#heading-id {
+  border: 5px solid yellow;
+} */
+/* .container {
+  border: 1px solid red;
+}
+.container P {
+  background-color: aqua;
+}
+.container > p {
+  border: 5px solid blue;
+} */
+/* .container > div > div p {
+  background-color: red;
+} */
+/* .container > div > div p ~ button {
+  /*siblings selector its used ~*/
+/* background-color: red;
+}  */
+/*.container > div > div p + button {
+  background-color: red; /* this called + ad sibling selector */
+/*} */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+#pseudo-container button {
+  border: 1px solid red;
+  background-color: red;
+}
+#pseudo-container button:hover {
+  border: 1px solid green;
+  background-color: green;
+}
+#pseudo-container > p {
+  border: 1px solid red;
+  background-color: red;
+}
+#pseudo-container > p:hover {
+  border: 1px solid green;
+  background-color: green;
+}
+#pseudo-container > a {
+  border: 1px solid red;
+}
+#pseudo-container > a:hover {
+  background: green;
+}
+#pdseudo-container > a:active {
+  background: blue;
+}
+/* #pseudo-container ul li:first-child {
+  background-color: aqua;
+}
+#pseudo-container ul li:last-child {
+  background-color: aqua;
+}
+#pseudo-container ul li:nth-child(2) {
+  background-color: aqua;
+} */
+
+#pseudo-container ul li:nth-child(odd) {
+  background-color: aqua;
+}
+#pseudo-container ul li:nth-child(even) {
+  background-color: red;
+}
+#pseudo-ele-container p::first-line {
+  background-color: red;
+}
+#pseudo-ele-container p::first-letter {
+  background-color: rgb(7, 196, 48);
+  font-size: larger;
+}
+#pseudo-ele-container h1 {
+  border: 1px solid red;
+}
+#pseudo-ele-container h1::before {
+  content: "This is from before";
+}
+#pseudo-ele-container h1::after {
+  content: "This is from after";
+}
+#pseudo-ele-container input {
+  border: 1px solid red;
+}
+#pseudo-ele-container input::placeholder {
+  background-color: aqua;
+}
