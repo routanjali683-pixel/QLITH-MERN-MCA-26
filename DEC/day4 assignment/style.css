@@ -1,0 +1,117 @@
+
+body {
+    background-color: white;
+    font-size: 18px;
+}
+
+h1 {
+    background-color: lightblue;
+    color: blue;
+}
+
+.hex {
+    color: #ff0000;
+}
+
+.rgb {
+    color: rgb(0, 0, 255);
+}
+
+.rgba {
+    color: rgba(255, 0, 0, 0.5);
+}
+
+.image {
+    width: 345px;
+    height: 215px;
+    background-image: url("image.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.repeat {
+    width: 100%;
+    height: 130px;
+    background-image: url("image.png");
+    background-repeat: repeat-x;
+    background-size: 250px 130px;
+}
+
+.size {
+    width: 230px;
+    height: 175px;
+    background-image: url("image.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.position {
+    width: 100%;
+    height: 170px;
+    background-image: url("image.png");
+    background-size: cover;
+    background-position: left center;
+}
+
+.scroll {
+    height: 150px;
+    background-image: url("image.png");
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+}
+
+.fixed {
+    height: 150px;
+    background-image: url("image.png");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+.local {
+    width: 100%;
+    height: 150px;
+    overflow: auto;
+    background-image: url("image.png");
+    background-attachment: local;
+    background-size: cover;
+}
+
+.local-content {
+    height: 350px;
+    padding: 5px;
+}
+
+.gradient {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 25px;
+    box-sizing: border-box;
+}
+
+.gradient b {
+    font-size: 20px;
+    color: black;
+}
+
+.linear {
+    background: linear-gradient(blue, cyan, springgreen);
+    height: 100vh;
+}
+
+.radial {
+    background: radial-gradient(circle, orange, red, purple);
+    height: 100vh;
+}
+
+.diagonal {
+    background: linear-gradient(to bottom right, white, lightgreen, navy);
+    height: 100vh;
+}
+
+.conic {
+    background: conic-gradient(red, orange, yellow, green, cyan, blue, purple, red);
+    height: 100vh;
+}
+

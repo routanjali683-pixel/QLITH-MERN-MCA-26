@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* #container {
+  border: 1px solid red;
+  height: 100vh;
+  background-image: url("./image.png");
+  background-repeat: no-repeat;
+  background-position: top;
+  background-color: red;
+}
+#container h1 {
+  color: white;
+  text-align: center;
+  font-size: 100px;
+}
+#container p {
+  text-align: center;
+  color: whitesmoke;
+} */
+#gradient-circle {
+  height: 100dvh;
+  background: radial-gradient(
+    circle,
+    #fe3c30,
+    #fd860e,
+    #ffbe03,
+    #66c753,
+    #4458d1,
+    #54259b,
+    #9000e6
+  );
+}
